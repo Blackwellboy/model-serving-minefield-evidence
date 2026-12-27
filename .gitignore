@@ -27,3 +27,5 @@ hosts.yml
 *credentials*.json
 *cookies*.txt
 *cookies*.json
+__pycache__/
+*.pyc
